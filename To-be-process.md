@@ -3,3 +3,7 @@ As seen in the as-is process, the important taks of distributing the incoming e-
 **# hier to-be process einfügen**
 
 After the customer submitted the contact form, the input is validated and the request analyzed by the backend system. For each submission, an identification of the appropriate categroy is integrated. As this is a typical text classification problem, the identification and classification of the categories is made with the help of _IBM Watson NLP/NLU_. 
+
+--> Prozess fertig beschreiben
+--> Vorteile (time-to-resonse, faster onboarding, customer experience)
+--> Description of human task
