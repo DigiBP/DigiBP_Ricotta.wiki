@@ -1,0 +1,1 @@
+About / Mission / Ideas, Goals / etc.
