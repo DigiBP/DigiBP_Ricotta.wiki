@@ -1,6 +1,6 @@
 Welcome to the DigiBP_Ricotta wiki!
 
-![Ricotta](![image](https://user-images.githubusercontent.com/55585608/78009737-bed63800-7341-11ea-9312-0f9c1c4d6f5b.png))
+![Ricotta]
 
 ![Bild](https://user-images.githubusercontent.com/55585608/78009737-bed63800-7341-11ea-9312-0f9c1c4d6f5b.png)
 
