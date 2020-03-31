@@ -1,5 +1,5 @@
 Welcome to the DigiBP_Ricotta wiki!
-![](ricotta_calda.jpg)
+
 It is very nice to see you on our wiki-page. We are delighted to present you our case. 
 # The Case
 The process we are carrying about is within a start-up. [Solutionary GmbH](https://www.solutionary.rocks/) provides consultancy and outsourcing for HR and enterprise vision & mission statements as well as culture and change management topics. 
@@ -12,6 +12,8 @@ So far an employee (Backoffice) is checking the general mailbox where the email 
 * For recruiting and employer branding it is [Romaine](https://www.linkedin.com/in/romaine-petrus-11a842121/). 
 * For vision, mission, change & culture it is [Reto](https://www.linkedin.com/in/retoschindler/).
 * For strategy & goals it is [Florian](https://www.linkedin.com/in/florian-jutzi-4149b787/).
+
+# Gap analysis/ Improvements
 
 # To be process
 As seen in the as-is process, the important taks of distributing the incoming e-mails to the right expert is done manually. This can lead to possible time lags, mistakes and bottlenecks could occur. The main aim of the to-be process is to optimize and automatize this important dispatching task. The future process at solutionary will be as follows:
