@@ -1,6 +1,6 @@
 Welcome to the DigiBP_Ricotta wiki!
 
-![Bild](https://user-images.githubusercontent.com/55585608/78009737-bed63800-7341-11ea-9312-0f9c1c4d6f5b.png =24x48)
+![Bild](https://user-images.githubusercontent.com/55585608/78009737-bed63800-7341-11ea-9312-0f9c1c4d6f5b.png)
 
 It is very nice to see you on our wiki-page. We are delighted to present you our case. 
 # The Case
