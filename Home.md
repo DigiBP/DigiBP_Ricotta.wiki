@@ -1,5 +1,5 @@
 Welcome to the DigiBP_Ricotta wiki!
-
+![Ricotta](![image](https://user-images.githubusercontent.com/55585608/78009737-bed63800-7341-11ea-9312-0f9c1c4d6f5b.png))
 It is very nice to see you on our wiki-page. We are delighted to present you our case. 
 # The Case
 The process we are carrying about is within a start-up. [Solutionary GmbH](https://www.solutionary.rocks/) provides consultancy and outsourcing for HR and enterprise vision & mission statements as well as culture and change management topics. 
