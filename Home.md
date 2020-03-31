@@ -14,9 +14,15 @@ So far an employee (Backoffice) is checking the general mailbox where the email 
 * For strategy & goals it is [Florian](https://www.linkedin.com/in/florian-jutzi-4149b787/).
 
 # Gap analysis/ Improvements
+* time to response
+* manually forwarding mail
+* free-up working time of backoffice employee
+* minimize human task
+* create automatic distribution of mails to responsible
+* include a human fall-back scenario to ensure no dead-ends for customer
 
 # To be process
-As seen in the as-is process, the important taks of distributing the incoming e-mails to the right expert is done manually. This can lead to possible time lags, mistakes and bottlenecks could occur. The main aim of the to-be process is to optimize and automatize this important dispatching task. The future process at solutionary will be as follows:
+As seen in the as-is process, the important task of distributing the incoming e-mails to the right expert is done manually. This can lead to possible time lags, mistakes and bottlenecks could occur. The main aim of the to-be process is to optimize and automatize this important dispatching task. The future process at solutionary will be as follows:
 
 After the customer submitted the contact form, the input is validated and the request analyzed by the backend system. For each submission, an identification of the appropriate categroy is integrated. As this is a typical text classification problem, the identification and classification of the categories is made with the help of _IBM Watson NLP/NLU_. 
 
