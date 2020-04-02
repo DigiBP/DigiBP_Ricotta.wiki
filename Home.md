@@ -4,11 +4,6 @@ Welcome to the DigiBP_Ricotta wiki!
 
 <!--width="500" height="350"-->
 
-It is very nice to see you on our wiki-page. We are delighted to present you our case. 
-Before you have a look at our case, please get to know us!
-* Joel Engel, [joel.engel@students.fhnw.ch](joel.engel@students.fhnw.ch), [j3ngel](https://github.com/j3ngel)
-* Jan Lindegger, [jan.lindegger@students.fhnw.ch](jan.lindegger@students.fhnw.ch); [JRL25](https://github.com/JRL25)
-* Florian Jutzi, [florian.jutzi@students.fhnw.ch](florian.jutzi@students.fhnw.ch); [flowwerk](https://github.com/flowwerk)
 
 # The Case
 The process we are carrying about is within a start-up. [Solutionary GmbH](https://www.solutionary.rocks/) provides consultancy and outsourcing for HR and enterprise vision & mission statements as well as culture and change management topics. 
