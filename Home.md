@@ -35,3 +35,5 @@ However, a fallback scenario needs to be implemented within the to-be process. I
 ## Targeted output
 With the to-be process implemented there should be an improve in time-to-response, a faster onboarding of the customer and, a better customer experience.
 
+#Contact/ Project Team
+Joel Engel, 
