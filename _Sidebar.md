@@ -7,6 +7,6 @@ Welcome to the Wiki of DigiBP_Ricotta. Please find below an overview of the resp
 4. [As-is Process](https://github.com/DigiBP/DigiBP_Ricotta/wiki/4.-As-is-process)
 5. [To-be Process](https://github.com/DigiBP/DigiBP_Ricotta/wiki/5.-To-be-process)
 6. [Evaluation](https://github.com/DigiBP/DigiBP_Ricotta/wiki/6.-Evaluation)
-7. Retrospective & Conclusion **_LINK Sobald Seite da ist einfügen_**
+7. [Retrospective and Conclusion](https://github.com/DigiBP/DigiBP_Ricotta/wiki/7.-Retrospective-and-Conclusion)
 8. [Outlook](https://github.com/DigiBP/DigiBP_Ricotta/wiki/8.-Outlook)
 ***
