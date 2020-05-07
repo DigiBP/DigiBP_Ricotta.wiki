@@ -1,7 +1,5 @@
 Welcome to the Wiki of DigiBP_Ricotta. Please find below an overview of the respective wiki. 
-
 ***
-
 [Home](https://github.com/DigiBP/DigiBP_Ricotta/wiki)
 1. [Project Team](https://github.com/DigiBP/DigiBP_Ricotta/wiki/1.-Project-Team)
 2. [About Solutionary GmbH](https://github.com/DigiBP/DigiBP_Ricotta/wiki/2.-About-Solutionary)
