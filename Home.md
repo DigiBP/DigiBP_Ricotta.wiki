@@ -10,11 +10,9 @@ To give you a small impression of the environment in which the project is being 
 
 And what did we actually work on? The initial situation is described in [chapter 3](https://github.com/DigiBP/DigiBP_Ricotta/wiki/3.-Our-Case). Our case deals with the digitalization of a contact process. You can find out what it looked like before we made our extensive adjustments in [chapter 4](https://github.com/DigiBP/DigiBP_Ricotta/wiki/4.-As-is-process), as-is Process. If you are on this subpage, try to guess what our solution looks like. Our newly implemented process is described in [chapter 5](https://github.com/DigiBP/DigiBP_Ricotta/wiki/5.-To-be-process), the to-be Process.
 
-You may have noticed while reading it that we initially intended to implement an AI to perform text recognition. Why this did not work, we will describe in [chapter 6](https://github.com/DigiBP/DigiBP_Ricotta/wiki/6.-Evaluation), Evaluation. 
+As a professional project team, we have also looked at ourselves. Our findings, but also those of Solutionary GmbH, are recorded in [chapter 6](https://github.com/DigiBP/DigiBP_Ricotta/wiki/6.-Retrospective-and-Conclusion) Retrospective and Conclusion. You may have noticed while reading it that we initially intended to implement an AI to perform text recognition. Why this did not work, we will describe in this chapter as well.
 
-As befits a professional project team, we have also looked at ourselves. Our findings, but also those of Solutionary GmbH, are recorded in [chapter 7](https://github.com/DigiBP/DigiBP_Ricotta/wiki/7.-Retrospective-and-Conclusion) Retrospective and Conclusion.
-
-[Chapter 8](https://github.com/DigiBP/DigiBP_Ricotta/wiki/8.-Outlook) concludes our Wiki with an outlook on what might follow in the future.
+[Chapter 7](https://github.com/DigiBP/DigiBP_Ricotta/wiki/7.-Outlook) concludes our Wiki with an outlook on what might follow in the future.
 
 We hope you enjoy exploring our Wiki and our work and do not hesitate to contact us if you have any questions.
 
