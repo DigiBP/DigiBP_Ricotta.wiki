@@ -16,4 +16,6 @@ As a professional project team, we have also looked at ourselves. Our findings, 
 
 We hope you enjoy exploring our Wiki and our work. Please do not hesitate to contact us if you have any questions.
 
+**Remark regarding the pictures:** Sometimes the content of images contained in wiki is rather difficult to read. The images in their original size can be viewed at: https://github.com/DigiBP/DigiBP_Ricotta/tree/master/src/main/resources/documents/wiki_images
+
 Stay healthy, stay happy, stay at home - Team Ricotta
